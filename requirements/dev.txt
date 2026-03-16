@@ -1,0 +1,6 @@
+-r base.txt
+pytest==8.0.2
+httpx==0.26.0
+alembic==1.13.1
+black==24.2.0
+ruff==0.2.2

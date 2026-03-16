@@ -1,0 +1,87 @@
+﻿Category,Feed Name,RSS/XML URL,Website URL,Type,Status
+Crypto,Vulnerabilities and Threat Research – Qualys Security Blog,https://blog.qualys.com/feed,https://blog.qualys.com,rss,done
+Crypto,A Few Thoughts on Cryptographic Engineering,http://blog.cryptographyengineering.com/feeds/posts/default,https://blog.cryptographyengineering.com,rss,done
+Misc,Der Flounder,https://derflounder.wordpress.com/feed/,https://derflounder.wordpress.com,rss,done
+Misc,Microsoft Security Blog,https://www.microsoft.com/security/blog/feed/,https://www.microsoft.com/en-us/security/blog/,rss,done
+Misc,CXSecurity: World Laboratory of Bugtraq 2,https://cxsecurity.com/wlb/rss/all/,https://cxsecurity.com/wlb/rss/all/,rss,troubleshoot
+Misc,Security Boulevard,https://securityboulevard.com/feed/,https://securityboulevard.com/,rss,done
+Misc,Google Online Security Blog,http://googleonlinesecurity.blogspot.com/feeds/posts/default,http://security.googleblog.com/,rss,done
+Misc,Tenable Blog,https://feeds.feedburner.com/tenable/qaXL,https://www.tenable.com/,rss,done
+Misc,Sploitus.com Exploits RSS Feed,https://sploitus.com/rss,https://sploitus.com/rss,rss,done
+Misc,Level Blue,https://levelblue.com/blogs/levelblue-blog/rss.xml,https://levelblue.com/,rss,done
+Misc,Filippo Valsorda,https://blog.filippo.io/rss/,https://words.filippo.io/,rss,done
+Misc,Bugtraq,http://seclists.org/rss/bugtraq.rss,http://seclists.org/#bugtraq,rss,done
+Misc,SuspeK,https://www.suspekt.org/feed/,https://www.suspek.org,rss,done
+Misc,Blog & What's New | Offensive Security,http://www.offensive-security.com/blog/feed/,https://www.offensive-security.com,rss,done
+Misc,Recent Commits to cve:main,https://github.com/trickest/cve/commits/main.atom,https://github.com/trickest/cve/commits/main,rss,done
+Misc,InfoSec Write-ups - Medium,https://infosecwriteups.com/feed,https://infosecwriteups.com?source=rss----7b722bfd1b8d---4,rss,done
+Misc,Publications on STAR Labs,https://starlabs.sg/publications/index.xml,https://starlabs.sg,rss,done
+Misc,SecurityWeek » Feed,https://www.securityweek.com/feed/,https://www.securityweek.com,rss,done
+MobileSecurity,SpyLogic.net,http://feeds.feedburner.com/spylogic,https://www.spylogic.net,rss,done
+MobileSecurity,GeoSn0w,https://geosn0w.github.io/feed.xml,https://geosn0w.github.io/,rss,done
+,,,,,
+MobileSecurity,Security Simplified!!!,http://nileshkapoor.blogspot.com/feeds/posts/default,http://nileshkapoor.blogspot.com/,rss,done
+MobileSecurity,Zdziarski,http://www.zdziarski.com/blog/?feed=rss2,https://www.zdziarski.com/blog,rss,done
+MobileSecurity,C-skills,http://c-skills.blogspot.com/feeds/posts/default,https://c-skills.blogspot.com/,rss,done
+MobileSecurity,Android Explorations,http://nelenkov.blogspot.com/feeds/posts/default,https://nelenkov.blogspot.com/,rss,done
+MobileSecurity,forensic blog,http://forensics.spreitzenbarth.de/feed/,https://forensics.spreitzenbarth.de,rss,done
+MobileSecurity,Chromium Blog,http://blog.chromium.org/feeds/posts/default,http://blog.chromium.org/,rss,done
+MobileSecurity,Corelan Cybersecurity Research,https://www.corelan.be/index.php/feed/,https://www.corelan.be,rss,done
+MobileSecurity,ElcomSoft blog,http://blog.elcomsoft.com/feed/,https://blog.elcomsoft.com,rss,done
+MobileSecurity,AppSec-Labs | Application Security,https://appsec-labs.com/blog/feed/,https://appsec-labs.com,rss,done
+MobileSecurity,bazad.github.io,https://bazad.github.io/feed.xml,https://bazad.github.io/,rss,done
+MobileSecurity,Sucuri Blog,http://feeds.feedburner.com/sucuri/blog,https://blog.sucuri.net/,rss,done
+MobileSecurity,NowSecure,https://www.nowsecure.com/feed/,https://www.nowsecure.com/,rss,done
+Pwn,Blogs on STAR Labs,https://starlabs.sg/blog/index.xml,https://starlabs.sg/logo-white.png,rss,done
+Pwn,modexp,https://modexp.wordpress.com/feed/,https://modexp.wordpress.com,rss,done
+Pwn,Exodus Intelligence,https://blog.exodusintel.com/feed/,https://blog.exodusintel.com/,rss,done
+Pwn,voidsecurity,http://v0ids3curity.blogspot.com/feeds/posts/default,https://www.voidsecurity.in/,rss,done
+Pwn,Lexfo's security blog,https://blog.lexfo.fr/feeds/all.atom.xml,https://blog.lexfo.fr/,rss,done
+Pwn,Insinuator.net,http://www.insinuator.net/feed/,https://insinuator.net,rss,done
+Pwn,Orange Cyberdefense,https://sensepost.com/rss.xml,https://sensepost.com/rss.xml,rss,done
+Pwn,Project Zero,http://googleprojectzero.blogspot.com/feeds/posts/default,https://googleprojectzero.blogspot.com/,rss,done
+Pwn,Objective-See's Blog,https://objective-see.com/rss.xml,https://www.objective-see.com,rss,done
+Pwn,Flexera Blog - Feed,http://feeds.feedburner.com/SecuniaResearch,https://www.flexera.com/blog,rss,done
+Pwn,secret club,https://secret.club/feed.xml,https://secret.club/,rss,done
+RedTeam,Secure Belief,http://amolnaik4.blogspot.com/feeds/posts/default,http://amolnaik4.blogspot.com/,rss,done
+RedTeam,Fox-IT International blog,http://blog.fox-it.com/feed/,https://blog.fox-it.com,rss,done
+RedTeam,Hacking Dream,https://www.hackingdream.net/feeds/posts/default?alt=rss,https://www.hackingdream.net/,rss,done
+RedTeam,NVISO Labs,https://blog.nviso.eu/feed/,https://blog.nviso.eu,rss,done
+RedTeam,Cheesy Rumbles,https://rastamouse.me/feed/,https://rastamouse.me/,rss,done
+RedTeam,Pentest Blog,https://pentest.blog/feed/,https://pentest.blog,rss,done
+RedTeam,BREAKDEV,https://breakdev.org/rss/,https://breakdev.org/,rss,done
+RedTeam,Shell is Only the Beginning,https://www.darkoperator.com/blog?format=rss,https://www.darkoperator.com/,rss,done
+RedTeam,GuidePoint Security,https://www.guidepointsecurity.com/feed/,https://www.guidepointsecurity.com,rss,done
+RedTeam,Securelist,http://www.securelist.com/en/rss/allupdates,https://securelist.com,rss,done
+RedTeam,Bug Bounty in InfoSec Write-ups on Medium,https://medium.com/feed/bugbountywriteup/tagged/bug-bounty,https://infosecwriteups.com/tagged/bug-bounty?source=rss----7b722bfd1b8d--bug_bounty,rss,done
+RedTeam,XPN InfoSec Blog,https://blog.xpnsec.com/rss/,https://blog.xpnsec.com/,rss,done
+RedTeam,SpiderLabs Blog from Trustwave,https://www.trustwave.com/en-us/rss/spiderlabs-blog/,https://www.trustwave.com/en-us/,rss,done
+RedTeam,Sandfly Security Blog RSS Feed,https://www.sandflysecurity.com/feed/,http://github.com/dylang/node-rss,rss,done
+RedTeam,Horizon3.ai,https://www.horizon3.ai/feed/,https://www.horizon3.ai/,rss,done
+Research,Trail of Bits Blog,https://blog.trailofbits.com/feed/,https://blog.trailofbits.com,rss,done
+Reverse,VMRay,https://www.vmray.com/feed/,https://www.vmray.com,rss,done
+Reverse,Quarkslab's blog,https://blog.quarkslab.com/feeds/all.rss.xml,http://blog.quarkslab.com/,rss,done
+Reverse,blog.avast.com EN,https://blog.avast.com/feed/,https://blog.avast.com,rss,done
+Reverse,Malwarebytes,http://blog.malwarebytes.org/feed/,https://www.malwarebytes.com/,rss,done
+Reverse,SentinelOne,https://www.sentinelone.com/feed/,https://www.sentinelone.com/,rss,done
+Reverse,Reverse Engineering,http://www.reddit.com/r/ReverseEngineering/.rss,https://www.reddit.com/r/ReverseEngineering/,rss,done
+WebSecurity,Sonar Blog,https://www.sonarsource.com/rss.xml,https://www.sonarsource.com/blog/,rss,done
+WebSecurity,Offensive OSINT,https://www.offensiveosint.io/rss/,https://www.offensiveosint.io/,rss,done
+WebSecurity,PortSwigger Research,https://portswigger.net/research/rss,https://portswigger.net/research,rss,done
+WebSecurity,The Akamai Blog (https://blogs.akamai.com/feeds.html),https://feeds.feedburner.com/akamai/blog,https://blogs.akamai.com,rss,done
+WebSecurity,PortSwigger Blog,https://portswigger.net/blog/rss,https://portswigger.net/blog,rss,done
+WebSecurity,Sean Heelan's Blog,https://sean.heelan.io/feed/,https://sean.heelan.io,rss,done
+WebSecurity,Intigriti,https://blog.intigriti.com/feed/,https://blog.intigriti.com/,rss,done
+WebSecurity,Exploit-DB.com RSS Feed,https://www.exploit-db.com/rss.xml,https://www.exploit-db.com,rss,done
+WebSecurity,daniel.haxx.se,https://daniel.haxx.se/blog/feed/,https://daniel.haxx.se/blog,rss,done
+WebSecurity,Mozilla Security Blog,http://blog.mozilla.org/security/feed/,https://blog.mozilla.org/security,rss,done
+WebSecurity,Adam Shostack & friends,https://adam.shostack.org/blog/feed/,https://adam.shostack.org/blog,rss,done
+WebSecurity,InfoSec Write-ups - Medium,https://medium.com/feed/bugbountywriteup,https://infosecwriteups.com?source=rss----7b722bfd1b8d---4,rss,done
+WebSecurity,Shubham Shah,https://shubs.io/rss/,http://shubs.io/,rss,done
+WebSecurity,Black Hills Information Security,https://www.blackhillsinfosec.com/feed/,https://www.blackhillsinfosec.com/blog/,rss,done
+WebSecurity,Blog - Praetorian,https://www.praetorian.com/blog/feed,https://www.praetorian.com/blog/,rss,done
+WebSecurity,Checkmarx.com,https://checkmarx.com/feed/,https://checkmarx.com/,rss,done
+WebSecurity,API Security News » Feed,https://apisecurity.io/feed/index.xml,https://apisecurity.io,rss,done
+WebSecurity,VAADATA – Ethical Hacking Services,https://www.vaadata.com/blog/feed/,https://www.vaadata.com/blog,rss,done
+WebSecurity,Team82 Disclosure Dashboard,https://claroty.com/team82/disclosure-dashboard/feed/atom,https://claroty.com,rss,done
+WirelessSecurity,rtl-sdr.com,http://www.rtl-sdr.com/feed/,https://www.rtl-sdr.com,rss,done
